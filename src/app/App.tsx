@@ -17,7 +17,6 @@ export function App() {
     'loading'
   )
 
-  const cameraEnabled = useStore((s) => s.cameraEnabled)
   const setCameraEnabled = useStore((s) => s.setCameraEnabled)
   const setCameraPermissionAsked = useStore((s) => s.setCameraPermissionAsked)
 

@@ -5,7 +5,7 @@ import { EFFECTS_CONFIG } from '../config/effects'
 
 export function useMouse() {
   const setMouse = useStore((s) => s.setMouse)
-  const setSmoothMouse = useStore((s) => s.setSmoothMouse)
+
 
   const handleMouseMove = useCallback(
     (e: MouseEvent) => {
