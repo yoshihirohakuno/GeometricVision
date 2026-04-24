@@ -1,0 +1,172 @@
+.hud {
+  position: fixed;
+  z-index: var(--z-hud);
+  pointer-events: none;
+}
+
+.hud > * {
+  pointer-events: auto;
+}
+
+/* Bottom-left controls */
+.controls {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: var(--z-hud);
+}
+
+.controlRow {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(5, 5, 8, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  transition: var(--transition-fast);
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: rgba(5, 5, 8, 0.8);
+  color: var(--color-text);
+  border-color: var(--color-border-hover);
+}
+
+.btn.active {
+  background: rgba(139, 92, 246, 0.15);
+  color: var(--color-accent-light);
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+.btnIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+/* Top-right status */
+.status {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  z-index: var(--z-hud);
+}
+
+.statusBadge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: rgba(5, 5, 8, 0.5);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  font-size: 0.65rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.dotActive {
+  background: #10B981;
+}
+
+/* Bottom-right guide */
+.guide {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  z-index: var(--z-hud);
+}
+
+.guideItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  font-size: 0.65rem;
+  color: var(--color-text-dim);
+  letter-spacing: 0.03em;
+  background: rgba(5, 5, 8, 0.3);
+  border-radius: var(--radius-xs);
+}
+
+.guideIcon {
+  font-size: 0.8rem;
+}
+
+/* Top-left title */
+.titleArea {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: var(--z-hud);
+}
+
+.appTitle {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--color-text);
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.appSubtitle {
+  font-size: 0.6rem;
+  color: var(--color-text-dim);
+  margin-top: 4px;
+  letter-spacing: 0.06em;
+}
+
+/* Palette indicator */
+.paletteIndicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.colorDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: var(--transition-fast);
+}
